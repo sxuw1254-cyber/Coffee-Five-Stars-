@@ -1,13 +1,25 @@
-ملفات تحديث موقع Cafe 5 Star
+Cafe 5 Star website release
 
-1) ارفعي index.html و cafe-logo.jpg إلى المستودع Cafe-5-star في GitHub.
-2) استبدلي ملف index.html القديم بالملف الجديد، وأضيفي cafe-logo.jpg في نفس المستوى.
-3) انتظري انتهاء GitHub Pages ثم افتحي رابط الموقع.
+Included:
+- index.html: customer gallery, photo upload, shareable image links, voting UI.
+- admin.html: authenticated admin login, moderation (approve/reject/delete), votes sorting.
+- admin_setup.sql: policies needed for admin operations on your existing Supabase schema.
 
-البيانات المعتمدة:
-Instagram: https://www.instagram.com/starcafe.5/
-WhatsApp/Phone: +968 9083 3339
+Upload:
+1. In your new GitHub repository, upload/replace index.html and admin.html at repository root.
+2. Upload cafe-logo.jpg at root (the logo file you already have).
+3. GitHub Pages Settings -> Pages -> Branch main / root.
+4. Run admin_setup.sql in Supabase SQL Editor.
 
-تنبيه مهم:
-هذه نسخة تعريفية للنشر الفوري. رفع الصور والتصويت المشترك ولوحة الإدارة وأرقام المشاركين الخاصة غير مفعلة في هذه النسخة.
-لا تجمعي أرقام المشاركين قبل ربط قاعدة بيانات مثل Supabase مع سياسات وصول آمنة وتسجيل دخول إداري حقيقي.
+Admin account:
+1. Supabase -> Authentication -> Users -> Add user; create your own admin email/password.
+2. Copy that Auth user's UUID.
+3. In SQL Editor, run: insert into public.admin_users(user_id) values ('YOUR-UUID');
+4. Admin page is: https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPO/admin.html
+
+Important:
+- Admin telephone number is NOT an authentication password and is not embedded in the website.
+- Customer phone numbers are not requested or displayed by this version.
+- Public photo upload is pending review; admin must approve.
+- This current browser-key voting is a best-effort duplicate guard per browser/device. It cannot guarantee one vote per human across multiple devices or cleared browser data. For strong voting integrity, add OTP/identity verification or a server-side anti-abuse service before announcing a verified one-person-one-vote contest.
+- Supabase publishable key is intended for public frontend use. Never add a secret/service_role key to website files.

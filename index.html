@@ -1,8 +1,7 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#171510">
 <title>Cafe 5 Star | مجتمع القهوة</title>
 <style>
@@ -12,81 +11,49 @@ a{color:inherit}.wrap{width:min(1080px,92%);margin:auto}
 header{display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--line);gap:16px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand img{width:62px;height:62px;border-radius:50%;object-fit:cover;background:#fff}.brand strong{font-size:19px;letter-spacing:.4px}.brand small{display:block;color:var(--muted);font-size:12px}
 nav{display:flex;gap:20px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--muted);font-size:14px}nav a:hover{color:var(--gold)}
-.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--gold);background:var(--gold);color:#21190f;padding:11px 18px;border-radius:999px;text-decoration:none;font-weight:700;cursor:pointer}
-.btn.secondary{background:transparent;color:var(--cream);border-color:var(--line)}
-.hero{padding:76px 0 58px;display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:36px}
-.eyebrow{color:var(--gold);font-size:13px;letter-spacing:2px}.hero h1{font-size:clamp(34px,6vw,62px);line-height:1.2;margin:12px 0}.hero p{color:var(--muted);max-width:600px;font-size:17px}
-.hero-logo{display:flex;justify-content:center}.hero-logo img{width:min(260px,70vw);border-radius:50%;box-shadow:0 18px 70px #0008}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:10px 0 48px}.stat{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:17px;text-align:center}.stat b{display:block;color:var(--gold);font-size:22px}.stat span{font-size:13px;color:var(--muted)}
-section{padding:24px 0 48px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:18px}.section-head h2{margin:0;font-size:26px}.section-head p{margin:3px 0 0;color:var(--muted);font-size:14px}
-.panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:22px}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.step{background:#242118;border-radius:15px;padding:18px}.step b{color:var(--gold);font-size:20px}.step p{margin:7px 0 0;color:var(--muted);font-size:14px}
-.notice{border:1px solid #715b3d;background:#2a241a;color:#ead7b9;padding:14px 16px;border-radius:14px;font-size:14px;margin-top:18px}
-.contact{display:flex;gap:12px;flex-wrap:wrap}.contact a{flex:1;min-width:190px;text-align:center}
-footer{border-top:1px solid var(--line);padding:26px 0 36px;text-align:center;color:var(--muted);font-size:13px}
-@media(max-width:700px){header{align-items:flex-start;flex-wrap:wrap}nav{order:3;width:100%;gap:15px}.hero{grid-template-columns:1fr;text-align:center;padding:48px 0 35px}.hero p{margin-inline:auto}.hero-logo{grid-row:1}.hero-logo img{width:150px}.actions{justify-content:center}.stats{gap:8px}.stat{padding:12px 5px}.steps{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column}}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--gold);background:var(--gold);color:#21190f;padding:11px 18px;border-radius:999px;text-decoration:none;font-weight:700;cursor:pointer;font:inherit;font-weight:700}
+.btn.secondary{background:transparent;color:var(--cream);border-color:var(--line)}button:disabled{opacity:.55;cursor:wait}
+.hero{padding:60px 0 35px;display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:36px}.eyebrow{color:var(--gold);font-size:13px;letter-spacing:2px}.hero h1{font-size:clamp(34px,6vw,62px);line-height:1.2;margin:12px 0}.hero p{color:var(--muted);max-width:600px;font-size:17px}.hero-logo{display:flex;justify-content:center}.hero-logo img{width:min(230px,70vw);border-radius:50%;box-shadow:0 18px 70px #0008}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+section{padding:22px 0 35px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:18px}.section-head h2{margin:0;font-size:25px}.section-head p{margin:3px 0 0;color:var(--muted);font-size:14px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:20px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:7px}.field label{color:var(--muted);font-size:14px}.field input{width:100%;padding:13px;background:#11110e;color:var(--cream);border:1px solid var(--line);border-radius:12px}.field input[type=file]{padding:10px}.formgrid .wide{grid-column:1/-1}.hint{color:var(--muted);font-size:13px}.message{padding:13px;border-radius:12px;margin-top:13px;background:#2a241a;color:#ead7b9;overflow-wrap:anywhere}.message.error{background:#492a24;color:#ffe0d8}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:15px}.photo{background:#14140f;border:1px solid var(--line);border-radius:16px;overflow:hidden}.photo img{display:block;width:100%;height:245px;object-fit:cover;background:#0c0c09}.photo-body{padding:13px}.vote-count{color:var(--gold);font-weight:800}.photo-actions{display:flex;gap:8px;margin-top:10px}.photo-actions button{flex:1}.sharebox{display:flex;gap:8px;direction:ltr;margin-top:10px}.sharebox input{min-width:0;flex:1;background:#11110e;color:var(--cream);border:1px solid var(--line);border-radius:10px;padding:9px}
+.empty{color:var(--muted);text-align:center;padding:25px}.hide{display:none!important}.notice{border:1px solid #715b3d;background:#2a241a;color:#ead7b9;padding:13px;border-radius:14px;font-size:14px;margin-top:15px}
+.contact{display:flex;gap:12px;flex-wrap:wrap}.contact a{flex:1;min-width:190px;text-align:center}footer{border-top:1px solid var(--line);padding:25px 0 35px;text-align:center;color:var(--muted);font-size:13px}
+@media(max-width:700px){header{align-items:flex-start;flex-wrap:wrap}nav{order:3;width:100%;gap:15px}.hero{grid-template-columns:1fr;text-align:center;padding:38px 0 25px}.hero p{margin-inline:auto}.hero-logo{grid-row:1}.hero-logo img{width:135px}.actions{justify-content:center}.formgrid{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.photo img{height:190px}.section-head{align-items:flex-start;flex-direction:column}}
 </style>
 </head>
-<body>
-<div class="wrap">
+<body><div class="wrap">
 <header>
-<a class="brand" href="#">
-<img src="cafe-logo.jpg" alt="شعار Cafe 5 Star">
-<span><strong>CAFE 5 STAR</strong><small>قهوة تجمعنا 🤎</small></span>
-</a>
-<nav><a href="#about">عن الفكرة</a><a href="#how">طريقة المشاركة</a><a href="#contact">تواصل معنا</a></nav>
-<a class="btn secondary" href="https://www.instagram.com/starcafe.5/" target="_blank" rel="noopener">حساب الكوفي ↗</a>
+<a class="brand" href="./"><img src="cafe-logo.jpg" alt="Cafe 5 Star logo" onerror="this.style.display='none'"><span><strong>CAFE 5 STAR</strong><small>قهوة تجمعنا 🤎</small></span></a>
+<nav><a href="#gallery">مشاهدة الصور</a><a href="#upload">شارك بصورتك</a><a href="#contact">تواصل معنا</a></nav>
+<a class="btn secondary" href="https://www.instagram.com/starcafe.5/" target="_blank" rel="noopener">إنستغرام ↗</a>
 </header>
-
 <main>
-<div class="hero">
-<div>
-<div class="eyebrow">أهلاً بكم في مجتمعنا</div>
-<h1>قهوتك تستاهل<br><span style="color:var(--gold)">تكون نجمة الأسبوع ☕</span></h1>
-<p>شارك لحظتك مع Cafe 5 Star، وخلي صورة طلبك تلهم غيرك. مجتمع واحد، صور قهوة جميلة، وتصويت لاختيار أفضل المشاركات.</p>
-<div class="actions">
-<a class="btn" href="https://www.instagram.com/starcafe.5/" target="_blank" rel="noopener">تابعنا على إنستغرام</a>
-<a class="btn secondary" href="https://wa.me/96890833339" target="_blank" rel="noopener">تواصل عبر واتساب</a>
-</div>
-</div>
-<div class="hero-logo"><img src="cafe-logo.jpg" alt="شعار Cafe 5 Star"></div>
-</div>
-
-<div class="stats">
-<div class="stat"><b>☕</b><span>صوّت لمشاركتك المفضلة</span></div>
-<div class="stat"><b>10</b><span>أفضل صور الأسبوع</span></div>
-<div class="stat"><b>🤎</b><span>مجتمع Cafe 5 Star</span></div>
-</div>
-
-<section id="about">
-<div class="section-head"><div><h2>مساحتك لعشاق القهوة</h2><p>كل صورة تحكي لحظة، وكل تصويت يصنع فرقاً.</p></div></div>
-<div class="panel">
-<p style="margin:0;color:var(--muted)">نرحب بمشاركة صور مشروباتكم وطلباتكم من Cafe 5 Star. تابعوا حسابنا لمعرفة موعد فتح المشاركة وإعلان أفضل 10 صور والفائز الأسبوعي.</p>
-</div>
-</section>
-
-<section id="how">
-<div class="section-head"><div><h2>كيف تشارك؟</h2><p>خطوات بسيطة للمشاركة في تحدي الأسبوع.</p></div></div>
-<div class="steps">
-<div class="step"><b>01 · صوّر</b><p>التقط صورة جميلة لطلبك من الكوفي.</p></div>
-<div class="step"><b>02 · شارك</b><p>أرسل مشاركتك عبر قنوات الكوفي عند فتح باب المسابقة.</p></div>
-<div class="step"><b>03 · صوّت</b><p>ادعم الصور المفضلة لديك بفنجان قهوة ☕.</p></div>
-</div>
-<div class="notice">تنبيه: نموذج رفع الصور والتصويت المباشر ولوحة الإدارة وربط أرقام المشاركين الخاصة لم تُفعّل بعد. لن نطلب رقم هاتفك عبر هذه الصفحة حالياً. سيتم تفعيلها بعد ربط قاعدة بيانات آمنة.</div>
-</section>
-
-<section id="contact">
-<div class="section-head"><div><h2>تواصل مع Cafe 5 Star</h2><p>نحن متواجدون على مدار 24 ساعة حسب حساب الكوفي.</p></div></div>
-<div class="contact">
-<a class="btn" href="https://www.instagram.com/starcafe.5/" target="_blank" rel="noopener">Instagram · @starcafe.5</a>
-<a class="btn secondary" href="https://wa.me/96890833339" target="_blank" rel="noopener">WhatsApp · +968 9083 3339</a>
-<a class="btn secondary" href="tel:+96890833339">اتصل بالكوفي</a>
-</div>
-</section>
-</main>
-<footer>© <span id="year"></span> CAFE 5 STAR · صُنعت القهوة لتُشارك ☕</footer>
-</div>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
-</body>
-</html>
+<div class="hero"><div><div class="eyebrow">أهلاً بكم في مجتمعنا</div><h1>قهوتك تستاهل<br><span style="color:var(--gold)">تكون نجمة ☕</span></h1><p>شارك صورة طلبك من Cafe 5 Star، وشارك رابطها مع أهلك وأصدقائك ليصوّتوا لها. لحظاتكم تصنع مجتمعنا.</p><div class="actions"><a class="btn" href="#upload">شارك بصورتك</a><a class="btn secondary" href="#gallery">مشاهدة الصور</a></div></div><div class="hero-logo"><img src="cafe-logo.jpg" alt="Cafe 5 Star" onerror="this.style.display='none'"></div></div>
+<section id="upload"><div class="section-head"><div><h2>شارك بصورتك</h2><p>ارفع صورة طلبك واحصل على رابط تشاركه.</p></div></div>
+<div class="panel"><form id="uploadForm" class="formgrid"><div class="field wide"><label for="photo">صورة الطلب أو المشروب</label><input id="photo" type="file" accept="image/jpeg,image/png,image/webp" required><span class="hint">الحد الأقصى 8 ميغابايت. لا ترفع صور أشخاص أو معلومات خاصة.</span></div><div class="wide"><button class="btn" id="uploadBtn" type="submit">إرسال الصورة للمراجعة</button></div></form><div id="uploadMsg" aria-live="polite"></div></div></section>
+<section id="gallery"><div class="section-head"><div><h2>صور المشاركين</h2><p>افتح الصورة أو صوّت لها بفنجان قهوة.</p></div><button class="btn secondary" id="refresh">تحديث الصور</button></div><div id="galleryGrid" class="gallery"><div class="empty">جاري تحميل الصور…</div></div></section>
+<section id="shareView" class="hide"><div class="panel" id="sharePanel"></div></section>
+<section id="contact"><div class="section-head"><div><h2>تواصل مع Cafe 5 Star</h2><p>يسعدنا تواصلكم 🤎</p></div></div><div class="contact"><a class="btn" href="https://www.instagram.com/starcafe.5/" target="_blank" rel="noopener">Instagram · @starcafe.5</a><a class="btn secondary" href="https://wa.me/96890833339" target="_blank" rel="noopener">WhatsApp · +968 9083 3339</a><a class="btn secondary" href="tel:+96890833339">اتصل بالكوفي</a></div></section>
+</main><footer>© <span id="year"></span> CAFE 5 STAR · قهوة تجمعنا ☕</footer></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+(() => {
+const URL='https://elrcmwhnchcxahdvykpc.supabase.co';
+const KEY='sb_publishable_l0397eZhDAR-o8HCHEmmpQ__Zk5W-68';
+const BUCKET='cafe-photos', db=window.supabase.createClient(URL,KEY);
+const $=id=>document.getElementById(id); $('year').textContent=new Date().getFullYear();
+const safe=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function makeKey(){let k=localStorage.getItem('cafe5star_voter');if(!k){k=crypto.randomUUID();localStorage.setItem('cafe5star_voter',k)}return k}
+function shareUrl(code){return location.origin+location.pathname+'?photo='+encodeURIComponent(code)}
+function message(text,error=false){$('uploadMsg').innerHTML='<div class="message '+(error?'error':'')+'">'+text+'</div>'}
+async function getCount(id){const r=await db.from('votes').select('id',{count:'exact',head:true}).eq('submission_id',id);return r.count||0}
+async function listPhotos(){const grid=$('galleryGrid');grid.innerHTML='<div class="empty">جاري تحميل الصور…</div>';const {data,error}=await db.from('submissions').select('id,share_code,image_path,created_at').eq('status','approved').order('created_at',{ascending:false});if(error){grid.innerHTML='<div class="empty">تعذر تحميل الصور. راجع إعدادات قاعدة البيانات.</div>';return}if(!data.length){grid.innerHTML='<div class="empty">لا توجد صور منشورة حالياً. شارك أول صورة!</div>';return}grid.innerHTML='';for(const p of data){const {data:u}=db.storage.from(BUCKET).getPublicUrl(p.image_path),count=await getCount(p.id),card=document.createElement('article');card.className='photo';card.innerHTML='<img loading="lazy" src="'+u.publicUrl+'" alt="صورة مشارك"><div class="photo-body"><div class="vote-count">'+count+' صوت</div><div class="photo-actions"><button class="btn secondary view">عرض</button><button class="btn vote" data-id="'+p.id+'">☕ تصويت</button></div><div class="sharebox"><input readonly value="'+safe(shareUrl(p.share_code))+'"><button class="btn secondary copy">نسخ</button></div></div>';card.querySelector('.view').onclick=()=>openPhoto(p.share_code);card.querySelector('.vote').onclick=()=>vote(p);card.querySelector('.copy').onclick=()=>copy(shareUrl(p.share_code));grid.appendChild(card)}}
+async function openPhoto(code){$('shareView').classList.remove('hide');$('sharePanel').innerHTML='<div class="empty">جاري فتح الصورة…</div>';const {data:p,error}=await db.from('submissions').select('id,share_code,image_path').eq('share_code',code).eq('status','approved').maybeSingle();if(error||!p){$('sharePanel').innerHTML='<p class="empty">الصورة غير موجودة أو تنتظر موافقة الإدارة.</p>';return}const {data:u}=db.storage.from(BUCKET).getPublicUrl(p.image_path),count=await getCount(p.id);$('sharePanel').innerHTML='<h2>صورة المشاركة</h2><img style="width:100%;max-height:70vh;object-fit:contain;border-radius:14px;background:#111" src="'+u.publicUrl+'" alt="صورة المشاركة"><p class="vote-count">'+count+' صوت</p><div class="photo-actions"><button class="btn vote" id="singleVote">☕ صوّت للصورة</button><button class="btn secondary" id="singleShare">مشاركة الرابط</button></div>'; $('singleVote').onclick=()=>vote(p);$('singleShare').onclick=()=>copy(shareUrl(p.share_code));}
+async function vote(p){const k=makeKey();if(localStorage.getItem('voted_'+p.id)){alert('سبق وصوّت لهذه الصورة من هذا المتصفح.');return}const buttons=[...document.querySelectorAll('.vote')];buttons.forEach(b=>b.disabled=true);const {error}=await db.from('votes').insert({submission_id:p.id,voter_key:k});buttons.forEach(b=>b.disabled=false);if(error){alert(error.code==='23505'?'سبق تسجيل هذا التصويت.':'تعذر التصويت حالياً.');return}localStorage.setItem('voted_'+p.id,'1');await listPhotos();const code=new URLSearchParams(location.search).get('photo');if(code)await openPhoto(code);else alert('تم تسجيل صوتك، شكراً! ☕')}
+async function copy(text){try{await navigator.clipboard.writeText(text);alert('تم نسخ رابط الصورة')}catch{prompt('انسخ رابط الصورة:',text)}}
+$('uploadForm').onsubmit=async e=>{e.preventDefault();const file=$('photo').files[0];if(!file)return;if(file.size>8*1024*1024){message('حجم الصورة أكبر من 8 ميغابايت.',true);return}const btn=$('uploadBtn');btn.disabled=true;btn.textContent='جارٍ رفع الصورة…';try{const code=crypto.randomUUID().replace(/-/g,'').slice(0,18),ext=(file.name.split('.').pop()||'jpg').replace(/[^a-z0-9]/gi,'')||'jpg',path=crypto.randomUUID()+'.'+ext;const up=await db.storage.from(BUCKET).upload(path,file,{contentType:file.type,upsert:false});if(up.error)throw up.error;const ins=await db.from('submissions').insert({share_code:code,image_path:path,status:'pending'});if(ins.error){await db.storage.from(BUCKET).remove([path]);throw ins.error}message('وصلتنا صورتك بنجاح وهي بانتظار موافقة الإدارة. بعد نشرها، استخدم رابط المشاركة التالي: <div class="sharebox"><input readonly value="'+safe(shareUrl(code))+'"><button class="btn secondary" type="button" id="copyPending">نسخ</button></div>');$('copyPending').onclick=()=>copy(shareUrl(code));$('uploadForm').reset()}catch(err){message('لم نتمكن من رفع الصورة. تأكد من إعدادات Supabase ثم حاول مجدداً.',true);console.error(err)}finally{btn.disabled=false;btn.textContent='إرسال الصورة للمراجعة'}};
+$('refresh').onclick=listPhotos();const code=new URLSearchParams(location.search).get('photo');if(code)openPhoto(code);listPhotos();
+})();
+</script>
+</body></html>
